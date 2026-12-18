@@ -10,7 +10,7 @@
 
 ### 🙋‍♀️ About me
 
-- 🇲🇩 From Moldova
+- 📍 From Moldova
 - 🗣️ Romanian · Russian · English
 - 🔎 Favorite moment: finding the one log line that explains everything
 
@@ -22,12 +22,6 @@
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
-
-### 🏆 Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=maiaextenda&theme=onedark&no-frame=true&no-bg=true&margin-w=4&column=7" alt="Trophies" />
-</div>
 
 ### 📊 Contributions
 
