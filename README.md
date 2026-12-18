@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**maiaextenda/maiaextenda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Maia+%F0%9F%91%8B;Incident+Analyst+%40+Extenda+Retail;Logs+%E2%86%92+data+%E2%86%92+code+%E2%86%92+root+cause" alt="Typing intro" />
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph" width="100%" />
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maiaextenda/maiaextenda/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maiaextenda/maiaextenda/output/github-snake.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/maiaextenda/maiaextenda/output/github-snake.svg" width="100%" />
+</picture>
+
+</div>
