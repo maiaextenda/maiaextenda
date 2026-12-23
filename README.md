@@ -37,6 +37,8 @@
 
 <div align="center">
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=maiaextenda&bg_color=0d1117&color=39d353&line=39d353&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity graph" />  
+
 <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph" width="100%" />
 
 <picture>
