@@ -39,11 +39,9 @@
 
 <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph" width="100%" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maiaextenda/maiaextenda/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maiaextenda/maiaextenda/output/github-snake.svg" />
-  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/maiaextenda/maiaextenda/output/github-snake.svg" width="100%" />
-</picture>
+<a href="https://github.com/maiaextenda/marble-machine"><img src="marbles.svg" alt="My contributions as a marble machine" width="100%" /></a>
+
+<sub>Want one? <a href="https://github.com/maiaextenda/marble-machine">Get the marble machine</a></sub>
 
 </div>
 
